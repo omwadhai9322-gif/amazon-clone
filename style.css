@@ -1,0 +1,224 @@
+*{
+    margin: 0px;
+    border: border-box;
+    font-family: arial;
+}
+.navbar{
+    height: 60px;
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.navlogo{
+    height:50px;
+    width: 100px;
+ 
+}
+.logo{
+    background-image: url("https://www.pngmart.com/files/23/Amazon-White-Logo-PNG.png");
+    background-size: cover;
+    height: 30px;
+    width: 100px;
+    margin-top:20px;
+}
+.border{
+    border: 2px solid transparent;
+}
+.border:hover {
+    border: 2px solid white;
+}
+.first{
+    color: #cccccc;
+    font-size: 0.85rem;
+    margin-left:15px;
+}
+.second{
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    margin-left:3px;
+}
+/* box 3 */
+.search{
+    display: flex;
+    height: 40px;
+    width: 620px;
+    background-color: pink;
+    border-radius: 4px;
+}
+.search-select{
+    width: 40px;
+    background-color: #f3f3f3;
+    text-align: center;
+    border-radius: 4px;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border: none;
+}
+.input-search{
+    width: 100%;
+    border: none;
+}
+.searchicon{
+    width: 40px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    font-size: 1.2rem;
+    background-color: orange;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+/* box4 */
+.signin{
+    font-size: 0.8rem;
+}
+.nav-second{
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+.nav-return{
+    font
+}
+.navcart i{
+    font-size: 30px;
+}
+.navcart{
+    font-size: 1rem;
+}
+.panel{
+    height: 40px;
+    background-color: #222f3d;
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.panel-op p{
+    display: inline;
+    margin-left: 15px;
+}
+.panel-op{
+    width: 70%;
+    font-size: 0.9rem;
+}
+.paneldeal{
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+.herosection{
+    background-image: url("https://images-eu.ssl-images-amazon.com/images/G/31/INSLGW/af_pc_2x._CB792409181_.jpg");
+    height: 350px;
+    background-size: cover;
+}
+.heromsg{
+    background-color: white;
+    color: black;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    width: 80%;
+}
+.heromsg a{
+    color: blue;
+}
+/* shopsection */
+.shopsection{
+     display: flex;
+     justify-content: space-evenly;
+     background-color: #e2e7e6;
+}
+.box{
+    border: 2px solid black;
+    height: 400px;
+    display: flex;
+    width: 23%;
+    background-color: white;
+    padding: 10px 0px 5px;
+    margin-top: 10px;
+}
+.box1{
+   background-image: url("https://tse2.mm.bing.net/th/id/OIP.0jZq_FURYmkXN9vr24aFgwHaHd?rs=1&pid=ImgDetMain&o=7&rm=3");
+   height: 400px;
+   background-size: cover; 
+}
+.boximage{
+   padding-bottom: 350px;
+}
+.boxcontent{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+.boxcontent p{
+    color: blue;
+}
+.box2{
+    background-image: url("https://img.freepik.com/premium-photo/gadgets-accessories-isolated-white-background_1272184-91.jpg");
+    height: 400px;
+    background-size: cover;
+}
+.box3{
+    background-image: url("https://thumbs.dreamstime.com/z/makeup-vivid-color-20866942.jpg");
+     height: 400px;
+    background-size: cover;
+}
+.box4{
+    background-image: url("https://www.favobag.com/image/cache/catalog/product/s/b/sbb070-01-800x800.jpg");
+     height: 400px;
+    background-size: cover;
+}
+footer{
+    margin-top: 15px;
+}
+.footpanel{
+    height: 50px;
+    background-color: #37475a;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+}
+.footpanel1 {
+    background-color: #222f3d;
+    height: 200px;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+}
+ul{
+    margin-top: 10px;
+}
+ul a{
+    font-size: 0.85rem;
+    margin-top: 15px;
+    display: block;
+}
+.footpanel2{
+    background-color: #222f3d;
+    height: 10px;
+    color: white;
+    border: 1px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo{
+    background-image: url("https://www.pngmart.com/files/23/Amazon-White-Logo-PNG.png");
+    background-size: cover;
+    height: 30px;
+    width: 100px;
+    margin-top:20px;
+}
+
+
+
+
+
+
+
+
